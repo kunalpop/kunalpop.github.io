@@ -1,5 +1,41 @@
 [
   {
+    "title": "Assurance By Design",
+    "image": "images/projects/assurance-by-design-dApp-2026.png",
+    "alt": "Assurance by design decentralized freelance platform illustration",
+    "year": "2026",
+    "categories": ["Blockchain and Web3 Technologies", "Software Engineering"],
+    "description": "Developed a decentralized application for granular carbon-emissions tracking across ten laptop life-cycle stages: case smelting, PCB manufacturing, battery manufacturing, screen manufacturing, assembly, packaging, shipping, usage, repair, and recycling. Implemented smart contracts to register participants, assign roles, mint product passports, issue carbon tokens, calculate product-level CO₂e, record hash-linked emission events, support audits and consensus-based corrections, automatically escalate stage-level threshold breaches, and facilitate governance. Demonstrated the app's verifiability, accountability, and data integrity for inter-organisational carbon-emissions tracking.",
+    "techLabel": "Technical Skills:",
+    "tech": [
+      "Permissioned Blockchain",
+      "QBFT Consensus",
+      "Smart Contracts",
+      "Solidity",
+      "Hardhat",
+      "TypeScript",
+      "React",
+      "ERC-1155 Tokens",
+      "Role-Based Access Control (RBAC)",
+      "UUPS Upgradeable Contracts",
+      "Cryptographic Hashing (Keccak-256)",
+      "Carbon Accounting",
+      "Docker",
+      "SQLite",
+      "IPFS"
+    ],
+    "managementLabel": "Management Competencies:",
+    "management": [
+      "Presentation",
+      "Project Management",
+      "Literature Review",
+      "Technical Documentation",
+      "Sustainability Analysis",
+      "System Evaluation",
+      "Performance Benchmarking"
+    ]
+  },
+  {
     "title": "Gig Secure",
     "image": "images/projects/freelance-dApp-2026.png",
     "alt": "Gig Secure decentralized freelance platform illustration",
