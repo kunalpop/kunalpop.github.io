@@ -75,7 +75,7 @@
       "Artificial Intelligence and Machine Learning",
       "Statistics"
     ],
-    "description": "Fine-tuned BERT and ALBERT with span-labelling heads to build an extractive question-answering system that extracts contiguous answer spans from passages, achieving benchmark-level F1 and Exact Match scores on the SQuAD dataset and corroborating the effectiveness of transformer-based models for extractive question answering for applications such as customer service, knowledge management, and legal and financial information extraction.",
+    "description": "Fine-tuned BERT and ALBERT with span-labelling heads to build an extractive question-answering system that extracts contiguous answer spans from passages, achieving benchmark-level F1 and Exact Match scores on the SQuAD dataset and corroborating the effectiveness of transformer-based models for extractive question answering for applications such as answering customer-service queries, searching internal knowledge bases, and extracting information from legal and financial documents.",
     "techLabel": "Technical Skills",
     "tech": [
       "Natural Language Processing",
