@@ -6,7 +6,7 @@
     "year": "2026",
     "categories": ["Blockchain and Web3 Technologies", "Software Engineering"],
     "description": "Developed a decentralized application for granular carbon-emissions tracking across ten laptop life-cycle stages. Implemented smart contracts for participant registration, role assignment, product passports, carbon tokens, CO₂e calculation, hash-linked records, audits, consensus-based corrections, threshold escalation, and governance. Demonstrated verifiability, accountability, and data integrity in inter-organisational emissions tracking.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "Permissioned Blockchain",
       "QBFT Consensus",
@@ -22,7 +22,7 @@
       "SQLite",
       "IPFS"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": [
       "Presentation",
       "Project Management",
@@ -44,7 +44,7 @@
       "Operations Research"
     ],
     "description": "Developed Gig Secure, a decentralized freelancing platform that implements escrow-based payments, milestone tracking, dispute resolution, and reputation management. Architected the smart contracts as a finite state machine to enforce valid workflow transitions, guaranteeing transactional integrity, automated settlements, and tamper-proof contract execution. The interaction between freelancers and clients was modelled as a strategic game.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "Blockchain",
       "Decentralized Application (dApp)",
@@ -61,7 +61,7 @@
       "Solidity",
       "IPFS"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": [
       "Presentation",
       "Documentation",
@@ -79,7 +79,7 @@
       "Statistics"
     ],
     "description": "Fine-tuned BERT and ALBERT with span-labelling heads to build an extractive question answering system that extracts answers as a contiguous span of text from a passage, achieving F1 and Exact Match (EM) performance at par with the benchmark, validating the effectiveness of transformer-based models for extractive question answering. Its application domains include customer service, knowledge management, legal and financial information extraction, and public information systems.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "Span Labelling",
       "Transfer Learning (Transformer Fine-Tuning)",
@@ -88,7 +88,7 @@
       "Hyperparameter Tuning",
       "Python (PyTorch)"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": ["Presentation", "Documentation", "Project Management"]
   },
   {
@@ -101,7 +101,7 @@
       "Software Engineering"
     ],
     "description": "Developed a Generative AI–powered mobile application to train nurses for Occupational English Test (OET) preparation. It consisted of a RAG-based chatbot to help nurses prepare for the test by comparing their responses to questions with AI-based responses to same questions, improving self-assessment and training efficiency.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "Software Engineering",
       "RAG",
@@ -112,7 +112,7 @@
       "FastAPI",
       "Microsoft Azure"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": [
       "Software Design and Architecture",
       "Project Management",
@@ -128,7 +128,7 @@
     "year": "2024",
     "categories": ["Software Engineering"],
     "description": "Led the end-to-end development of a children's quiz web application for MyGov.in, driving digital civic engagement for the Government of India. Managed cross-functional software engineering teams and government stakeholders while contributing hands-on across the technology stack. Architected and built the system, including a scalable backend and two interactive frontends: a secure administrative dashboard and an interactive student quizzing portal.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "ReactJs",
       "NestJS",
@@ -140,7 +140,7 @@
       "Database Design",
       "Microservices"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": [
       "Scrum",
       "JIRA",
@@ -157,7 +157,7 @@
     "year": "2023",
     "categories": ["Software Engineering"],
     "description": "Built a scalable backend system for motor and health insurance renewals for an insurance aggregator, enabling smooth policy renewals, validations, and integrations with external partners.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "NestJS",
       "PostgreSQL",
@@ -166,7 +166,7 @@
       "Microservices",
       "RabbitMQ"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": [
       "Scrum",
       "JIRA",
@@ -182,7 +182,7 @@
     "year": "2022",
     "categories": ["Operations Research", "Software Engineering"],
     "description": "Engineered an automated scheduling system that computes optimal surgeon travel routes and heuristically allocates operation theatre slots, eliminating double-bookings and absorbing minor time delays. Enabled one-click schedule generation and dynamic rescheduling, automatically recalculating time-slots and theater allocations for doctors in response to delays, cancellations, or emergency cases.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "Vehicle Routing (TSP-Dijkstra’s Algorithm)",
       "Heuristics",
@@ -194,7 +194,7 @@
       "MongoDB",
       "Django"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": [
       "Operational Planning",
       "Stakeholder Management",
@@ -213,7 +213,7 @@
       "Artificial Intelligence and Machine Learning"
     ],
     "description": "Developed Financial Insight which is an AI-powered investment platform that combines fundamental analysis with Generative AI insights from annual reports to deliver transparent, explainable stock recommendations. Integrating the elements of fundamental analysis, quantitative finance, and qualitative business insights, the platform helps equity investors evaluate financial health, growth prospects, and future valuation with greater efficiency, efficacy, confidence, and consistency while reducing substantial manual effort.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "Fundamental Analysis",
       "Quantitative Finance",
@@ -230,7 +230,7 @@
       "Python",
       "MongoDB"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": [
       "Software Design and Architecture",
       "Software Requirements Specifications",
@@ -249,7 +249,7 @@
       "Artificial Intelligence and Machine Learning"
     ],
     "description": "Designed and built a worldwide contacts forecasting system, streamlining, standardizing, and scaling the Worldwide Customer Service supply chain demand forecasting. The system, which automated the demand forecasting and the demand allocation, enabled Amazon Devices and Digital Services portfolio expansion into 15+ countries, adding billion(s) in incremental revenue and cutting million(s) in annual operational costs. Built on Lean principles, the system could seamlessly scale to virtually any number of new devices, geographies, and business units.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "Forecasting",
       "Capacity Planning",
@@ -263,7 +263,7 @@
       "Analytical Methods",
       "Predictive Analytics"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": [
       "Strategic Planning",
       "Financial Planning",
@@ -287,7 +287,7 @@
       "Statistics"
     ],
     "description": "Built a hybrid recommendation system combining content-filtering and collaborative-filtering techniques to deliver personalized apparel recommendations, improving relevance, customer engagement, and sales. Incorported recency to prioritize users' recent interactions, enabling the model to adapt to evolving preferences and seasonal shopping trends.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "Recommender Systems",
       "Growth Hacking",
@@ -304,7 +304,7 @@
       "R",
       "SQL"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": [
       "Cross Functional Collaboration",
       "Stakeholder Management",
@@ -323,7 +323,7 @@
       "Engineering"
     ],
     "description": "Built a predictive analytics model to anticipate valve trip events in gas turbines using machine learning and deep learning, enabling proactive maintenance and reducing unplanned downtime, and thus preventing critical damage to turbines. Engineered time-series features from sensor data, evaluated multiple classification models, and optimized performance through hyperparameter tuning and cross-validation.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "Predictive Maintenance",
       "Exploratory Data Analysis",
@@ -334,7 +334,7 @@
       "Feature Engineering",
       "Information Fusion"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": [
       "Cross Functional Collaboration",
       "Stakeholder Management",
@@ -349,7 +349,7 @@
     "year": "2013",
     "categories": ["Engineering", "Statistics"],
     "description": "Designed a refrigerator compressor prototype with an energy efficiency ratio - cooling capacity per unit power consumption - above industry benchmarks and a probabilistic fatigue life of its components exceeding 20 years. Because the appliances business sells millions of refrigerators annually and the compressor accounts for about 90% of a refrigerator’s energy consumption, the design was projected to significantly lower the electricity bills for households across North America.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "Design For Six Sigma (DFSS)",
       "Statistics",
@@ -363,7 +363,7 @@
       "Product Design",
       "Additive Manufacturing"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": [
       "Cross Functional Collaboration",
       "Stakeholder Management",
@@ -378,7 +378,7 @@
     "year": "2012",
     "categories": ["Finance", "Statistics"],
     "description": "Fitted marginal distributions of capital asset returns from empirical data and combined them into a joint distribution using a copula-based dependence structure to capture tail co-movement across assets. Ran Monte Carlo simulations on the joint distribution to generate thousands of market scenarios and computed Value at Risk (VaR) and Conditional Value at Risk (CVaR) from the resulting portfolio loss distribution. Further evaluated portfolio resilience under adverse conditions through stress testing, and conducted sensitivity analyses to assess how shifts in asset allocation affected overall risk.",
-    "techLabel": "Technical Skills:",
+    "techLabel": "Technical Skills",
     "tech": [
       "Uncertainity Modelling",
       "Capital Asset Portfolio Risk Management",
@@ -387,7 +387,7 @@
       "Stress Testing",
       "Sensitivity Analysis"
     ],
-    "managementLabel": "Management Competencies:",
+    "managementLabel": "Management Competencies",
     "management": [
       "Analytical Thinking",
       "Communication",

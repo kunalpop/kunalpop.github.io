@@ -73,7 +73,10 @@ function renderProjectDetails(project) {
         src="${project.image}"
         alt="${project.alt}"
       />
-      <p class="project-description">${project.description}</p>
+      <div class="project-description">
+        <h3 class="project-description-title">Synopsis</h3>
+        <p class="project-description-text">${project.description}</p>
+      </div>
       <div class="project-skills">
         <div class="skill-section">
           <strong>${project.techLabel}</strong>
@@ -198,6 +201,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const dialogContent = dialog.querySelector(".project-dialog-content");
       const closeButton = dialog.querySelector(".project-dialog-close");
       let lastProjectIndex = null;
+      let previousRootOverflow = null;
 
       closeButton.addEventListener("click", () => dialog.close());
       dialog.addEventListener("click", (event) => {
@@ -206,6 +210,10 @@ document.addEventListener("DOMContentLoaded", () => {
         }
       });
       dialog.addEventListener("close", () => {
+        if (previousRootOverflow !== null) {
+          document.documentElement.style.overflow = previousRootOverflow;
+          previousRootOverflow = null;
+        }
         if (lastProjectIndex !== null) {
           projectsContainer
             .querySelector(`[data-project-index="${lastProjectIndex}"]`)
@@ -228,6 +236,8 @@ document.addEventListener("DOMContentLoaded", () => {
         lastProjectIndex = projectIndex;
         dialogContent.innerHTML = renderProjectDetails(projects[projectIndex]);
         dialog.showModal();
+        previousRootOverflow = document.documentElement.style.overflow;
+        document.documentElement.style.overflow = "hidden";
         closeButton.focus();
       }
 
