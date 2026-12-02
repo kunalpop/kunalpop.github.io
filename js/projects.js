@@ -91,7 +91,11 @@ function renderProjectDetails(project) {
 }
 
 function renderCategoryFilter(selected) {
-  const options = ["All", ...ALL_CATEGORIES]
+  const categoryOptions = ["All", ...ALL_CATEGORIES];
+  const longestCategory = categoryOptions.reduce((longest, category) =>
+    category.length > longest.length ? category : longest,
+  );
+  const options = categoryOptions
     .map((category) => {
       const isSelected = category === selected;
       return `
@@ -111,6 +115,7 @@ function renderCategoryFilter(selected) {
     <div class="category-filter">
       <label id="category-select-label" for="category-select">Select Category:</label>
       <div class="category-control">
+        <span class="category-select-sizer" aria-hidden="true">${longestCategory}</span>
         <button
           id="category-select"
           class="category-select"
