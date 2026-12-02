@@ -57,7 +57,7 @@ body #projects-container {
 }
 
 body .background-overlay {
-  background-image: url("images/singapore_QHD.jpg");
+  background-image: url("images/singapore_QHD.webp");
   background-size: cover;
   background-position: center 10%;
   min-height: 100vh;
