@@ -102,7 +102,7 @@
       "Artificial Intelligence and Machine Learning",
       "Software Engineering"
     ],
-    "description": "Developed a Generative AI–powered mobile application to help nurses prepare for the Occupational English Test (OET). Built a retrieval-augmented generation chatbot that compared users’ answers with AI-generated model responses to the same questions, improving self-assessment through quality text and speech, avatar generation, and more efficient preparation through independent practice.",
+    "description": "Developed a Generative AI–powered mobile application to help nurses prepare for the Occupational English Test (OET). Built a retrieval-augmented generation chatbot that compared users’ answers with AI-generated model responses to the same questions, improving self-assessment through quality text, speech, and avatar generation, and more efficient preparation through independent practice.",
     "techLabel": "Technical Skills",
     "tech": [
       "Software Engineering",
@@ -131,7 +131,7 @@
     "alt": "Children's quizzing website illustration",
     "year": "2024",
     "categories": ["Software Engineering"],
-    "description": "Led development of a children’s quiz web application for MyGov.in, helping advance digital civic engagement for the Government of India. Coordinated cross-functional engineering teams and government stakeholders while contributing across the technology stack. Architected and implemented a scalable backend with two interactive interfaces: a secure administrative dashboard and a student-facing quiz portal.",
+    "description": "Led the development of a children’s quiz web application for MyGov.in, helping advance digital civic engagement for the Government of India. Coordinated cross-functional engineering teams and government stakeholders while contributing across the technology stack. Architected and implemented a scalable backend with two interactive interfaces: a secure administrative dashboard and a student-facing quiz portal.",
     "techLabel": "Technical Skills",
     "tech": [
       "ReactJs",
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "title": "Operation Theatre Scheduler",
+    "title": "Operation Theater Scheduler",
     "image": "images/projects/ot-scheduler-2022.webp",
     "alt": "Automated hospital operation theatre scheduling system illustration",
     "year": "2022",
@@ -322,7 +322,7 @@
   },
   {
     "title": "Gas Turbine Trip Prediction",
-    "image": "images/projects/turbune-analytics-2014.webp",
+    "image": "images/projects/turbine-analytics-2014.webp",
     "alt": "Gas turbine trip prediction system illustration",
     "year": "2014",
     "categories": [
