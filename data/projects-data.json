@@ -1,18 +1,16 @@
 [
   {
     "title": "Assurance By Design",
-    "image": "images/projects/assurance-by-design-dApp-2026.png",
+    "image": "images/projects/assurance-by-design-dApp-2026.webp",
     "alt": "Assurance by design decentralized freelance platform illustration",
     "year": "2026",
     "categories": ["Blockchain and Web3 Technologies", "Software Engineering"],
-    "description": "Developed a decentralized application for granular carbon-emissions tracking across ten laptop life-cycle stages: case smelting, PCB manufacturing, battery manufacturing, screen manufacturing, assembly, packaging, shipping, usage, repair, and recycling. Implemented smart contracts to register participants, assign roles, mint product passports, issue carbon tokens, calculate product-level CO₂e, record hash-linked emission events, support audits and consensus-based corrections, automatically escalate stage-level threshold breaches, and facilitate governance. Demonstrated the app's verifiability, accountability, and data integrity for inter-organisational carbon-emissions tracking.",
+    "description": "Developed a decentralized application for granular carbon-emissions tracking across ten laptop life-cycle stages. Implemented smart contracts for participant registration, role assignment, product passports, carbon tokens, CO₂e calculation, hash-linked records, audits, consensus-based corrections, threshold escalation, and governance. Demonstrated verifiability, accountability, and data integrity in inter-organisational emissions tracking.",
     "techLabel": "Technical Skills:",
     "tech": [
       "Permissioned Blockchain",
       "QBFT Consensus",
-      "Smart Contracts",
       "Solidity",
-      "Hardhat",
       "TypeScript",
       "React",
       "ERC-1155 Tokens",
@@ -37,7 +35,7 @@
   },
   {
     "title": "Gig Secure",
-    "image": "images/projects/freelance-dApp-2026.png",
+    "image": "images/projects/freelance-dApp-2026.webp",
     "alt": "Gig Secure decentralized freelance platform illustration",
     "year": "2026",
     "categories": [
@@ -73,7 +71,7 @@
   },
   {
     "title": "Extractive Question Answering",
-    "image": "images/projects/extractive-question-answering-2025.png",
+    "image": "images/projects/extractive-question-answering-2025.webp",
     "alt": "Extractive Question Answering AI illustration",
     "year": "2025",
     "categories": [
@@ -95,7 +93,7 @@
   },
   {
     "title": "Generative AI Training App to Train Nurses in English",
-    "image": "images/projects/genai-nurses-2024.png",
+    "image": "images/projects/genai-nurses-2024.webp",
     "alt": "Generative AI nurse English training app illustration",
     "year": "2024",
     "categories": [
@@ -125,7 +123,7 @@
   },
   {
     "title": "Children's Quizzing Website for the Government of India",
-    "image": "images/projects/children-quiz-2024.png",
+    "image": "images/projects/children-quiz-2024.webp",
     "alt": "Children's quizzing website illustration",
     "year": "2024",
     "categories": ["Software Engineering"],
@@ -154,7 +152,7 @@
   },
   {
     "title": "Motor and Health Insurance Renewal Backend",
-    "image": "images/projects/insurance-renewal-2023.png",
+    "image": "images/projects/insurance-renewal-2023.webp",
     "alt": "Motor and health insurance renewal backend illustration",
     "year": "2023",
     "categories": ["Software Engineering"],
@@ -179,7 +177,7 @@
   },
   {
     "title": "Operation Theatre Scheduler",
-    "image": "images/projects/ot-scheduler-2022.png",
+    "image": "images/projects/ot-scheduler-2022.webp",
     "alt": "Automated hospital operation theatre scheduling system illustration",
     "year": "2022",
     "categories": ["Operations Research", "Software Engineering"],
@@ -206,7 +204,7 @@
   },
   {
     "title": "Financial Insight",
-    "image": "images/projects/stock-price-prediction-2021.png",
+    "image": "images/projects/stock-price-prediction-2021.webp",
     "alt": "Financial Insight AI-powered investment platform illustration",
     "year": "2021",
     "categories": [
@@ -242,7 +240,7 @@
   },
   {
     "title": "Worldwide Capacity Planning",
-    "image": "images/projects/wwcp-2018.png",
+    "image": "images/projects/wwcp-2018.webp",
     "alt": "Worldwide capacity planning forecasting system illustration",
     "year": "2018",
     "categories": [
@@ -281,7 +279,7 @@
   },
   {
     "title": "Apparel Recommendation System",
-    "image": "images/projects/apparel-recommender-2016.png",
+    "image": "images/projects/apparel-recommender-2016.webp",
     "alt": "Apparel recommendation system illustration",
     "year": "2016",
     "categories": [
@@ -316,7 +314,7 @@
   },
   {
     "title": "Gas Turbine Trip Prediction",
-    "image": "images/projects/turbune-analytics-2014.png",
+    "image": "images/projects/turbune-analytics-2014.webp",
     "alt": "Gas turbine trip prediction system illustration",
     "year": "2014",
     "categories": [
@@ -346,7 +344,7 @@
   },
   {
     "title": "Six Sigma Quality Refrigerator Compressor",
-    "image": "images/projects/six-sigma-compressor-2013.png",
+    "image": "images/projects/six-sigma-compressor-2013.webp",
     "alt": "Refrigerator compressor design illustration",
     "year": "2013",
     "categories": ["Engineering", "Statistics"],
@@ -375,7 +373,7 @@
   },
   {
     "title": "Capital Asset Portfolio Risk Modelling",
-    "image": "images/projects/asset-portfolio-risk-assessment-2012.png",
+    "image": "images/projects/asset-portfolio-risk-assessment-2012.webp",
     "alt": "Asset portfolio risk assessment illustration",
     "year": "2012",
     "categories": ["Finance", "Statistics"],

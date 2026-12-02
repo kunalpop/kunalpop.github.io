@@ -19,71 +19,125 @@ function renderCategoryTags(categories) {
     .join("");
 }
 
-function renderProject(project) {
-  const managementBlock =
-    project.management && project.managementLabel
-      ? `<p>
-            <strong>${project.managementLabel}</strong>
-            ${project.management.join(", ")}
-          </p>`
-      : "";
+function renderSkillTags(skills, className) {
+  return skills
+    .map((skill) => `<span class="skill-tag ${className}">${skill}</span>`)
+    .join("");
+}
 
+function renderProject(project, index) {
   return `
-    <div class="project">
-      <!-- Title at top center -->
+    <div
+      class="project"
+      data-project-index="${index}"
+      tabindex="0"
+      role="button"
+      aria-haspopup="dialog"
+      aria-label="View details for ${project.title}"
+    >
       <div class="project-header-title">
         <h2>${project.title}</h2>
       </div>
-
-      <!-- Left and Right cards -->
-      <div class="project-content">
-        <!-- Left card: image + year -->
-        <div class="project-left-card">
-          <div class="category-tags">
-            ${renderCategoryTags(project.categories)}
-          </div>
-          <img
-            src="${project.image}"
-            alt="${project.alt}"
-          />
-          <span class="year">${project.year}</span>
+      <div class="project-left-card">
+        <div class="category-tags">
+          ${renderCategoryTags(project.categories)}
         </div>
-
-        <!-- Right card: description -->
-        <div class="project-right-card">
-          <p>
-            ${project.description}
-          </p>
-          <p>
-            <strong>${project.techLabel}</strong>
-            ${project.tech.join(", ")}
-          </p>
-          ${managementBlock}
-        </div>
+        <img src="${project.image}" alt="${project.alt}" />
+        <span class="year">${project.year}</span>
       </div>
     </div>
+  `;
+}
+
+function renderProjectDetails(project) {
+  const managementBlock =
+    project.management && project.managementLabel
+      ? `<div class="skill-section">
+          <strong>${project.managementLabel}</strong>
+          <div class="skill-tags">
+            ${renderSkillTags(project.management, "management-skill")}
+          </div>
+        </div>`
+      : "";
+
+  return `
+    <section
+      class="project-details"
+      aria-labelledby="project-dialog-title"
+    >
+      <h2 class="project-dialog-title" id="project-dialog-title">
+        ${project.title}
+      </h2>
+      <img
+        class="project-dialog-image"
+        src="${project.image}"
+        alt="${project.alt}"
+      />
+      <p class="project-description">${project.description}</p>
+      <div class="project-skills">
+        <div class="skill-section">
+          <strong>${project.techLabel}</strong>
+          <div class="skill-tags">
+            ${renderSkillTags(project.tech, "technical-skill")}
+          </div>
+        </div>
+        ${managementBlock}
+      </div>
+    </section>
   `;
 }
 
 function renderCategoryFilter(selected) {
   const options = ["All", ...ALL_CATEGORIES]
     .map((category) => {
-      const isSelected = category === selected ? "selected" : "";
-      return `<option value="${category}" ${isSelected}>${category}</option>`;
+      const isSelected = category === selected;
+      return `
+        <button
+          class="category-option"
+          type="button"
+          role="option"
+          aria-selected="${isSelected}"
+          tabindex="-1"
+          data-category="${category}"
+        >${category}</button>
+      `;
     })
     .join("");
 
   return `
     <div class="category-filter">
-      <label for="category-select">Select Category:</label>
-        <select id="category-select">
+      <label id="category-select-label" for="category-select">Select Category:</label>
+      <div class="category-control">
+        <button
+          id="category-select"
+          class="category-select"
+          type="button"
+          aria-labelledby="category-select-label category-select-value"
+          aria-haspopup="listbox"
+          aria-expanded="false"
+          aria-controls="category-options"
+        >
+          <span id="category-select-value">${selected}</span>
+        </button>
+        <div
+          id="category-options"
+          class="category-options"
+          role="listbox"
+          aria-labelledby="category-select-label"
+          hidden
+        >
           ${options}
-        </select>
+        </div>
+      </div>
     </div>
   `;
 }
 
-function renderProjectsList(projects, selectedCategory) {
+function renderProjectsList(
+  projects,
+  selectedCategory,
+  projectsPerRow,
+) {
   const filtered =
     selectedCategory && selectedCategory !== "All"
       ? projects.filter((project) =>
@@ -91,7 +145,19 @@ function renderProjectsList(projects, selectedCategory) {
         )
       : projects;
 
-  return filtered.map(renderProject).join("");
+  const rows = [];
+  for (let start = 0; start < filtered.length; start += projectsPerRow) {
+    const rowProjects = filtered.slice(start, start + projectsPerRow);
+    const projectCards = rowProjects
+      .map((project) => {
+        const index = projects.indexOf(project);
+        return renderProject(project, index);
+      })
+      .join("");
+
+    rows.push(`<div class="project-row">${projectCards}</div>`);
+  }
+  return rows.join("");
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -107,27 +173,157 @@ document.addEventListener("DOMContentLoaded", () => {
     })
     .then((projects) => {
       let selectedCategory = "All";
+      let projectsPerRow = getProjectsPerRow();
+
+      projectsContainer.innerHTML = `
+        <projects-component>
+          <div class="container" id="projects-page-content"></div>
+          <dialog class="project-dialog" id="project-dialog" aria-label="Project details">
+            <div class="project-dialog-close-row">
+              <button
+                class="project-dialog-close"
+                type="button"
+                aria-label="Close project details"
+              >Close</button>
+            </div>
+            <div class="project-dialog-content"></div>
+          </dialog>
+        </projects-component>
+      `;
+
+      const pageContent = projectsContainer.querySelector(
+        "#projects-page-content",
+      );
+      const dialog = projectsContainer.querySelector("#project-dialog");
+      const dialogContent = dialog.querySelector(".project-dialog-content");
+      const closeButton = dialog.querySelector(".project-dialog-close");
+      let lastProjectIndex = null;
+
+      closeButton.addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", (event) => {
+        if (event.target === dialog) {
+          dialog.close();
+        }
+      });
+      dialog.addEventListener("close", () => {
+        if (lastProjectIndex !== null) {
+          projectsContainer
+            .querySelector(`[data-project-index="${lastProjectIndex}"]`)
+            ?.focus();
+          lastProjectIndex = null;
+        }
+      });
+
+      document.addEventListener("click", (event) => {
+        const filter = projectsContainer.querySelector(".category-filter");
+        if (filter && !filter.contains(event.target)) {
+          const trigger = filter.querySelector(".category-select");
+          const options = filter.querySelector(".category-options");
+          trigger.setAttribute("aria-expanded", "false");
+          options.hidden = true;
+        }
+      });
+
+      function openProject(projectIndex) {
+        lastProjectIndex = projectIndex;
+        dialogContent.innerHTML = renderProjectDetails(projects[projectIndex]);
+        dialog.showModal();
+        closeButton.focus();
+      }
 
       function draw() {
-        projectsContainer.innerHTML = `
-          <projects-component>
-            <div class="container">
-              ${renderCategoryFilter(selectedCategory)}
-              <div class="projects-list">
-                ${renderProjectsList(projects, selectedCategory)}
-              </div>
-            </div>
-          </projects-component>
+        pageContent.innerHTML = `
+          ${renderCategoryFilter(selectedCategory)}
+          <div class="projects-list">
+            ${renderProjectsList(projects, selectedCategory, projectsPerRow)}
+          </div>
         `;
 
-        const select = document.getElementById("category-select");
-        select.addEventListener("change", (event) => {
-          selectedCategory = event.target.value;
-          draw();
+        const trigger = document.getElementById("category-select");
+        const options = document.getElementById("category-options");
+        const optionButtons = [
+          ...projectsContainer.querySelectorAll(".category-option"),
+        ];
+        const selectedOptionIndex = ["All", ...ALL_CATEGORIES].indexOf(
+          selectedCategory,
+        );
+
+        function setMenuOpen(isOpen, focusIndex = selectedOptionIndex) {
+          options.hidden = !isOpen;
+          trigger.setAttribute("aria-expanded", String(isOpen));
+          if (isOpen) {
+            optionButtons[focusIndex]?.focus();
+          }
+        }
+
+        trigger.addEventListener("click", () => {
+          const isOpen = trigger.getAttribute("aria-expanded") === "true";
+          setMenuOpen(!isOpen);
+        });
+        trigger.addEventListener("keydown", (event) => {
+          if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+            event.preventDefault();
+            setMenuOpen(true);
+          }
+        });
+
+        optionButtons.forEach((option, index) => {
+          option.addEventListener("click", () => {
+            selectedCategory = option.dataset.category;
+            draw();
+            document.getElementById("category-select")?.focus();
+          });
+          option.addEventListener("keydown", (event) => {
+            if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+              event.preventDefault();
+              const step = event.key === "ArrowDown" ? 1 : -1;
+              const nextIndex =
+                (index + step + optionButtons.length) % optionButtons.length;
+              optionButtons[nextIndex].focus();
+            } else if (event.key === "Home" || event.key === "End") {
+              event.preventDefault();
+              const nextIndex =
+                event.key === "Home" ? 0 : optionButtons.length - 1;
+              optionButtons[nextIndex].focus();
+            } else if (event.key === "Escape") {
+              event.preventDefault();
+              setMenuOpen(false);
+              trigger.focus();
+            }
+          });
+        });
+
+        projectsContainer.querySelectorAll(".project").forEach((project) => {
+          function showDetails() {
+            const projectIndex = Number(project.dataset.projectIndex);
+            openProject(projectIndex);
+          }
+
+          project.addEventListener("click", showDetails);
+          project.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+              event.preventDefault();
+              showDetails();
+            }
+          });
         });
       }
 
       draw();
+
+      window.addEventListener("resize", () => {
+        const nextProjectsPerRow = getProjectsPerRow();
+        if (nextProjectsPerRow !== projectsPerRow) {
+          projectsPerRow = nextProjectsPerRow;
+          draw();
+        }
+      });
     })
     .catch((err) => console.error("Projects load failed:", err));
 });
+
+function getProjectsPerRow() {
+  if (window.innerWidth <= 768) return 1;
+  if (window.innerWidth <= 1024) return 2;
+  return 3;
+}
