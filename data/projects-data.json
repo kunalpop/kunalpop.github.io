@@ -84,7 +84,8 @@
       "Sliding Windows",
       "Joint Probability Inference",
       "Hyperparameter Tuning",
-      "Python (PyTorch)"
+      "Python (PyTorch)",
+      "GPU-accelerated Model Training"
     ],
     "managementLabel": "Management Competencies",
     "management": [
@@ -102,7 +103,7 @@
       "Artificial Intelligence and Machine Learning",
       "Software Engineering"
     ],
-    "description": "Developed a Generative AI–powered mobile application to help nurses prepare for the Occupational English Test (OET). Built a retrieval-augmented generation chatbot that compared users’ answers with AI-generated model responses to the same questions, improving self-assessment through quality text, speech, and avatar generation, and more efficient preparation through independent practice.",
+    "description": "Developed a Generative AI–powered mobile application to help nurses prepare for the Occupational English Test (OET). Built a retrieval-augmented generation chatbot that compared users’ answers with AI-generated model responses, supporting self-assessment through high-quality text, speech, and avatar generation and improving preparation efficiency through independent practice.",
     "techLabel": "Technical Skills",
     "tech": [
       "Software Engineering",
@@ -185,7 +186,7 @@
     "alt": "Automated hospital operation theatre scheduling system illustration",
     "year": "2022",
     "categories": ["Operations Research", "Software Engineering"],
-    "description": "Engineered an automated scheduling system that computes optimal surgeon travel routes and heuristically allocates operating room slots, eliminating double-bookings and absorbing minor time delays. Enabled one-click schedule generation and dynamic rescheduling, automatically recalculating time slots and theater allocations for doctors in response to delays, cancellations, or emergency cases.",
+    "description": "Engineered an automated scheduling system that computes optimal surgeon travel routes and heuristically allocates operating room slots, eliminating double-bookings and absorbing minor time delays. The system enabled one-click schedule generation and dynamic rescheduling, automatically recalculating time slots and theater allocations for doctors in response to delays, cancellations, or emergency cases.",
     "techLabel": "Technical Skills",
     "tech": [
       "Vehicle Routing (TSP-Dijkstra’s solver)",
@@ -217,7 +218,7 @@
       "Software Engineering",
       "Artificial Intelligence and Machine Learning"
     ],
-    "description": "Developed Financial Insight, an AI-powered investment platform that combines fundamental and quantitative analysis with Generative AI insights from annual reports to deliver transparent, explainable stock recommendations. Integrating the elements of fundamental analysis, quantitative finance, and qualitative business insights, the platform helps equity investors evaluate financial health, growth prospects, and future valuation with greater efficiency, efficacy, confidence, and consistency while reducing substantial manual effort.",
+    "description": "Developed an AI-powered investment platform that combines fundamental and quantitative analysis with Generative AI insights from annual reports to deliver transparent, explainable stock recommendations. Integrating the elements of fundamental analysis, quantitative finance, and qualitative business insights, the platform helps equity investors evaluate financial health, growth prospects, and future valuation with greater efficiency, efficacy, confidence, and consistency while reducing substantial manual effort.",
     "techLabel": "Technical Skills",
     "tech": [
       "Fundamental Analysis",
@@ -253,7 +254,7 @@
       "Statistics",
       "Artificial Intelligence and Machine Learning"
     ],
-    "description": "Designed and built a contacts forecasting system that streamlined, standardized, and scaled worldwide customer-service supply-chain planning. The system automated demand forecasting and demand allocation, enabling Amazon Devices and Digital Services to expand into 15+ countries, generating billions in incremental revenue and reducing millions in annual operating costs. Built on Lean principles, it can scale to any number of devices, geographies, and business units.",
+    "description": "Designed and built a contacts forecasting system that streamlined, standardized, and scaled the worldwide customer-service supply-chain planning. The system automated demand forecasting and demand allocation, enabling Amazon Devices and Digital Services to expand into 15+ countries, generating billions in incremental revenue and reducing millions in annual operating costs. Built on Lean principles, it can scale to any number of devices, geographies, and business units.",
     "techLabel": "Technical Skills",
     "tech": [
       "Forecasting",
