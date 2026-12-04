@@ -2,23 +2,55 @@ const aboutUrl = new URL(
   "../components/about.html",
   document.currentScript.src,
 );
+const introductionUrl = new URL(
+  "../data/introduction.json",
+  document.currentScript.src,
+);
 
 document.addEventListener("DOMContentLoaded", () => {
   const aboutContainer = document.getElementById("about-container");
   if (!aboutContainer) return;
 
-  fetch(aboutUrl)
-    .then((response) => {
+  Promise.all([
+    fetch(aboutUrl).then((response) => {
       if (!response.ok) {
         throw new Error("Could not load about.html");
       }
       return response.text();
-    })
-    .then((html) => {
+    }),
+    fetch(introductionUrl).then((response) => {
+      if (!response.ok) {
+        throw new Error("Could not load introduction.json");
+      }
+      return response.json();
+    }),
+  ])
+    .then(([html, data]) => {
       aboutContainer.innerHTML = html;
 
       const intro = aboutContainer.querySelector(".intro");
-      if (!intro) return;
+      if (!intro) {
+        throw new Error("Could not find the introduction container");
+      }
+
+      const introduction = data?.introduction;
+      const professionalParagraph = intro.querySelector(
+        '[data-introduction="professional"]',
+      );
+      const personalParagraph = intro.querySelector(
+        '[data-introduction="personal"]',
+      );
+      if (
+        typeof introduction?.professional !== "string" ||
+        typeof introduction?.personal !== "string" ||
+        !professionalParagraph ||
+        !personalParagraph
+      ) {
+        throw new Error("Invalid introduction data");
+      }
+
+      professionalParagraph.textContent = introduction.professional;
+      personalParagraph.textContent = introduction.personal;
 
       const fitIntroText = () => {
         const paragraphs = intro.querySelectorAll("p");
