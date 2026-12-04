@@ -41,7 +41,7 @@
       "Software Engineering",
       "Operations Research"
     ],
-    "description": "Developed a decentralized freelancing platform with escrow payments, milestone tracking, dispute resolution, and reputation management. Designed smart contracts as finite-state machines to enforce valid workflow transitions, ensuring transactional integrity, automated settlements, and tamper-resistant execution, and modelled freelancer–client interactions as a strategic game to analyse incentives and decision-making.",
+    "description": "Developed a decentralized freelancing platform with escrow payments, milestone tracking, dispute resolution, and reputation management. It implements a finite-state machine to enforce valid workflow transitions, ensuring transactional integrity, automated settlements, and tamper-resistant execution. The freelancer–client interaction is modelled as a strategic game to analyse incentives and decision-making.",
     "techLabel": "Technical Skills",
     "tech": [
       "Blockchain",
@@ -103,7 +103,7 @@
       "Artificial Intelligence and Machine Learning",
       "Software Engineering"
     ],
-    "description": "Developed a Generative AI–powered mobile application to help nurses prepare for the Occupational English Test (OET). Built a retrieval-augmented generation chatbot that compared users’ answers with AI-generated model responses, supporting self-assessment through high-quality text, speech, and avatar generation and improving preparation efficiency through independent practice.",
+    "description": "Developed a Generative AI–powered mobile application to help nurses prepare for the Occupational English Test (OET). It consisted a retrieval-augmented generation chatbot that compared users’ answers with AI-generated model responses, supporting self-assessment through high-quality text, speech, and avatar generation and improving preparation efficiency through independent practice.",
     "techLabel": "Technical Skills",
     "tech": [
       "Software Engineering",
@@ -132,7 +132,7 @@
     "alt": "Children's quizzing website illustration",
     "year": "2024",
     "categories": ["Software Engineering"],
-    "description": "Led the development of a children’s quiz web application for MyGov.in, helping advance digital civic engagement for the Government of India. Coordinated cross-functional engineering teams and government stakeholders while contributing across the technology stack. Architected and implemented a scalable backend with two interactive interfaces: a secure administrative dashboard and a student-facing quiz portal.",
+    "description": "Led the development of a children’s quiz web application for MyGov.in, helping advance digital civic engagement for the Government of India. The project involved coordinating cross-functional engineering teams and government stakeholders while contributing across the technology stack. It consisted a scalable backend with two interactive interfaces: a secure administrative dashboard and a student-facing quiz portal.",
     "techLabel": "Technical Skills",
     "tech": [
       "ReactJs",
@@ -161,7 +161,7 @@
     "alt": "Motor and health insurance renewal backend illustration",
     "year": "2023",
     "categories": ["Software Engineering"],
-    "description": "Built a scalable backend system supporting motor and health insurance renewals for an insurance aggregator. Enabled automated policy renewal workflows, eligibility validation, payment processing, document generation, and secure integrations with insurers and external service partners. Improved operational efficiency, reduced manual intervention, and delivered a reliable customer experience at scale.",
+    "description": "Built a scalable backend system supporting motor and health insurance renewals for an insurance aggregator. It enabled automated policy renewal workflows, eligibility validation, payment processing, document generation, and secure integrations with insurers and external service partners, improving operational efficiency, reducing manual intervention, and delivering a reliable customer experience at scale.",
     "techLabel": "Technical Skills",
     "tech": [
       "NestJS",
@@ -295,7 +295,7 @@
       "Artificial Intelligence and Machine Learning",
       "Statistics"
     ],
-    "description": "Built a hybrid recommendation system combining content-based filtering and collaborative-filtering techniques to deliver personalized apparel recommendations, improving relevance, customer engagement, and sales. Incorported recency to prioritize users' recent interactions, enabling the model to adapt to evolving preferences and seasonal shopping trends while improving sales-conversion-rate across diverse customer segments and categories.",
+    "description": "Built a hybrid recommendation system combining content-based filtering and collaborative-filtering techniques to deliver personalized apparel recommendations, improving relevance, customer engagement, and sales. It incorporated recency to prioritize users' recent interactions, enabling the model to adapt to evolving preferences and seasonal shopping trends while improving sales-conversion-rate across diverse customer segments and categories.",
     "techLabel": "Technical Skills",
     "tech": [
       "Recommender Systems",
@@ -331,7 +331,7 @@
       "Statistics",
       "Engineering"
     ],
-    "description": "Built a predictive analytics model to anticipate valve trip events in gas turbines using machine learning and deep learning, enabling proactive maintenance and reducing unplanned downtime, and thus preventing critical damage to turbines. Engineered features from time-series sensor data, evaluated multiple classification models, and optimized performance through hyperparameter tuning and cross-validation.",
+    "description": "Built a predictive analytics model to anticipate valve trip events in gas turbines using machine learning and deep learning, enabling proactive maintenance and reducing unplanned downtime, and thus preventing critical damage to turbines. The solution used features from time-series sensor data, evaluated multiple classification models, and optimized performance through hyperparameter tuning and cross-validation.",
     "techLabel": "Technical Skills",
     "tech": [
       "Predictive Maintenance",
@@ -389,7 +389,7 @@
     "alt": "Asset portfolio risk assessment illustration",
     "year": "2012",
     "categories": ["Finance", "Statistics"],
-    "description": "Fitted empirical marginal distributions of capital-asset returns and combined them into a copula-based joint distribution capturing tail co-movement. Ran Monte Carlo simulations to generate thousands of market scenarios and calculated VaR and CVaR from portfolio losses. Stress-tested portfolio resilience and performed sensitivity analysis to assess how asset-allocation changes affected overall risk.",
+    "description": "Fitted empirical marginal distributions of capital asset returns and combined them into a copula-based joint distribution to capture tail co-movement; ran Monte Carlo simulations across thousands of market scenarios to calculate portfolio VaR and CVaR; and conducted stress test and sensitivity analysis to assess how asset-allocation changes affected portfolio risk.",
     "techLabel": "Technical Skills",
     "tech": [
       "Uncertainity Modelling",
