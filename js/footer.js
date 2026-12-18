@@ -16,6 +16,8 @@ document.addEventListener("DOMContentLoaded", () => {
     })
     .then((html) => {
       footerContainer.innerHTML = html;
+      footerContainer.querySelector("#current-year").textContent =
+        new Date().getFullYear();
 
       const modal = document.getElementById("contactModal");
       const contactBtn = document.getElementById("contactBtn");
