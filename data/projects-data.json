@@ -17,7 +17,8 @@
       "Universal Upgradeable Proxy Standard (UUPS)",
       "Cryptographic Hashing (Keccak-256)",
       "Docker",
-      "IPFS"
+      "IPFS",
+      "Zero Knowledge Proofs"
     ],
     "managementLabel": "Management Competencies",
     "management": [
